@@ -63,7 +63,7 @@ function addToCart(name, image) {
   }
 
   updateCartCount();
-  alert(name + " added to cart");
+  
 }
 
 /* CART COUNT */
