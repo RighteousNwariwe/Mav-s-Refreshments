@@ -1,178 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Mav's Refreshments</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <title>Mav's Refreshments</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- Navigation -->
-    <header><!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Mav's Refreshments</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+<header class="app-header">
+  <div class="logo-wrapper">
+    <img src="images/Logo.jpeg" alt="Mav's Logo" class="logo">
+    <span class="brand-name">Mav's Refreshments</span>
+  </div>
+  
+  <button class="cart-btn" onclick="openCart()">
+    🛒 <span id="cart-count">0</span>
+  </button>
+</header>
 
-    <!-- Navigation -->
-    <header>
-        <h1>Mav's Refreshments</h1>
-        <nav>
-            <a href="#intro">Home</a>
-            <a href="#about">About</a>
-            <a href="#products">Drinks</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<section class="intro section">
+  <div class="slideshow-container">
+    <div class="slide active">
+      <img src="images/customers1.jpeg" alt="Customer">
+    </div>
+    <div class="slide">
+      <img src="images/customers2.jpeg" alt="Customer">
+    </div>
+    <div class="slide">
+      <img src="images/customers3.jpeg" alt="Customer">
+    </div>
+    <div class="slide">
+      <img src="images/customers4.jpeg" alt="Customer">
+    </div>
+    <div class="slide">
+      <img src="images/customers5.jpeg" alt="Customer">
+    </div>
+    <div class="slide">
+      <img src="images/customers6.jpeg" alt="Customer">
+    </div>
+    <div class="slide">
+      <img src="images/customers7.jpeg" alt="Customer">
+    </div>
+    
+    <button class="slideshow-btn prev" onclick="changeSlide(-1)">❮</button>
+    <button class="slideshow-btn next" onclick="changeSlide(1)">❯</button>
+    
+    <div class="slideshow-overlay">
+      <h2>Bold. Cold. Unforgettable.</h2>
+      <p>
+        Vanderbijlpark's home of rule-breaking summer drinks.
+        We don't just serve refreshment — we serve an experience.
+      </p>
+    </div>
+    
+    <div class="slideshow-dots">
+      <span class="dot active" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+      <span class="dot" onclick="currentSlide(4)"></span>
+      <span class="dot" onclick="currentSlide(5)"></span>
+      <span class="dot" onclick="currentSlide(6)"></span>
+      <span class="dot" onclick="currentSlide(7)"></span>
+    </div>
+  </div>
+</section>
 
-    <!-- Intro Section -->
-    <section id="intro" class="section intro">
-        <h2>Welcome to Mav's Refreshments</h2>
-        <p>
-            Vanderbijlpark's home of summer drinks that are bold, flavorful blends 
-            that break the rules of ordinary refreshment.  
-            We don't just serve drinks — we serve an experience.
-        </p>
-        <button onclick="scrollToProducts()">View Our Drinks</button>
-    </section>
+<section class="section">
+  <h2>About Us</h2>
+  <p>
+    At Mav's, refreshment is daring and unforgettable.
+    Proudly South African, we craft bold summer drinks
+    that keep you coming back.
+  </p>
+</section>
 
-    <!-- About Us -->
-    <section id="about" class="section">
-        <h2>About Us</h2>
-        <p>
-            At Mav's, we believe refreshment should be fun, daring, and unforgettable.
-            Based in Vanderbijlpark, our small but passionate team specializes in creating
-            summer drinks that surprise your taste buds and keep you coming back for more.
-        </p>
-        <ul>
-            <li>Locally rooted, proudly South African</li>
-            <li>Focused on creativity and bold flavors</li>
-            <li>Dedicated to serving drinks that stand out</li>
-        </ul>
-    </section>
+<section id="products" class="section products">
+  <h2>Our Drinks</h2>
 
-    <!-- Products Section -->
-    <section id="products" class="section">
-        <h2>Our Drinks</h2>
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="images/drinks1.jpeg" alt="Tropical Splash">
+      <h3>Tropical Splash</h3>
+      <button onclick="addToCart('Tropical Splash','images/drinks1.jpeg')">
+        Add
+      </button>
+    </div>
 
-        <div class="product-grid">
-            <div class="product-card">
-                <img src="images/drink1.jpg" alt="Tropical Splash">
-                <h3>Tropical Splash</h3>
-                <p>Fruity, icy, and perfect for hot summer days.</p>
-                <button>Add to Cart</button>
-            </div>
+    <div class="product-card">
+      <img src="images/drinks5.jpeg" alt="Berry Blast">
+      <h3>Berry Blast</h3>
+      <button onclick="addToCart('Berry Blast','images/drinks5.jpeg')">
+        Add
+      </button>
+    </div>
 
-            <div class="product-card">
-                <img src="images/drink2.jpg" alt="Berry Blast">
-                <h3>Berry Blast</h3>
-                <p>A bold mix of berries with a refreshing twist.</p>
-                <button>Add to Cart</button>
-            </div>
+    <div class="product-card">
+      <img src="images/drinks3.jpeg" alt="Citrus Rush">
+      <h3>Citrus Rush</h3>
+      <button onclick="addToCart('Citrus Rush','images/drinks3.jpeg')">
+        Add
+      </button>
+    </div>
+  </div>
+</section>
 
-            <div class="product-card">
-                <img src="images/drink3.jpg" alt="Citrus Rush">
-                <h3>Citrus Rush</h3>
-                <p>Zesty citrus flavors that wake up your senses.</p>
-                <button>Add to Cart</button>
-            </div>
-        </div>
-    </section>
+<section class="section contact">
+  <h2>Contact</h2>
+  <p>📧 Sphamandlamavuso25@gmail.com</p>
+  <p>📞 081 275 7511</p>
+</section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section contact">
-        <h2>Contact Us</h2>
-        <p><strong>Email:</strong> Sphamandlamavuso25@gmail.com</p>
-        <p><strong>Phone:</strong> 081 275 7511</p>
-        <p><strong>Location:</strong> Vanderbijlpark, South Africa</p>
-    </section>
+<footer>
+  <p>&copy; 2026 Mav's Refreshments</p>
+</footer>
 
-    <footer>
-        <p>&copy; 2026 Mav's Refreshments. All rights reserved.</p>
-    </footer>
 
-    <script src="script.js"></script>
-</body>
-</html>
+<!-- CART MODAL -->
+<div id="cart-modal" class="cart-modal">
+  <div class="cart-content">
+    <h2>Your Order</h2>
 
-        <h1>Mav's Refreshments</h1>
-        <nav>
-            <a href="#intro">Home</a>
-            <a href="#about">About</a>
-            <a href="#products">Drinks</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+    <ul id="cart-items" class="cart-list"></ul>
 
-    <!-- Intro Section -->
-    <section id="intro" class="section intro">
-        <h2>Welcome to Mav's Refreshments</h2>
-        <p>
-            Vanderbijlpark's home of summer drinks that are bold, flavorful blends 
-            that break the rules of ordinary refreshment.  
-            We don't just serve drinks — we serve an experience.
-        </p>
-        <button onclick="scrollToProducts()">View Our Drinks</button>
-    </section>
+    <button class="send-btn whatsapp" onclick="sendWhatsAppOrder()">
+      WhatsApp Order
+    </button>
 
-    <!-- About Us -->
-    <section id="about" class="section">
-        <h2>About Us</h2>
-        <p>
-            At Mav's, we believe refreshment should be fun, daring, and unforgettable.
-            Based in Vanderbijlpark, our small but passionate team specializes in creating
-            summer drinks that surprise your taste buds and keep you coming back for more.
-        </p>
-        <ul>
-            <li>Locally rooted, proudly South African</li>
-            <li>Focused on creativity and bold flavors</li>
-            <li>Dedicated to serving drinks that stand out</li>
-        </ul>
-    </section>
+    <button class="send-btn email" onclick="sendEmailOrder()">
+      Email Order
+    </button>
 
-    <!-- Products Section -->
-    <section id="products" class="section">
-        <h2>Our Drinks</h2>
+    <button class="close-btn" onclick="closeCart()">Close</button>
+  </div>
+</div>
 
-        <div class="product-grid">
-            <div class="product-card">
-                <img src="images/drink1.jpg" alt="Tropical Splash">
-                <h3>Tropical Splash</h3>
-                <p>Fruity, icy, and perfect for hot summer days.</p>
-                <button>Add to Cart</button>
-            </div>
 
-            <div class="product-card">
-                <img src="images/drink2.jpg" alt="Berry Blast">
-                <h3>Berry Blast</h3>
-                <p>A bold mix of berries with a refreshing twist.</p>
-                <button>Add to Cart</button>
-            </div>
-
-            <div class="product-card">
-                <img src="images/drink3.jpg" alt="Citrus Rush">
-                <h3>Citrus Rush</h3>
-                <p>Zesty citrus flavors that wake up your senses.</p>
-                <button>Add to Cart</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section contact">
-        <h2>Contact Us</h2>
-        <p><strong>Email:</strong> Sphamandlamavuso25@gmail.com</p>
-        <p><strong>Phone:</strong> 081 275 7511</p>
-        <p><strong>Location:</strong> Vanderbijlpark, South Africa</p>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Mav's Refreshments. All rights reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
