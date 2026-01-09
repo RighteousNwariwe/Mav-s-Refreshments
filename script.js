@@ -130,7 +130,7 @@ function sendWhatsAppOrder() {
     return;
   }
 
-  const phone = "27680022727";
+  const phone = "27812757511";
   const message =
     "Hello Mav's Refreshments,%0A%0AOrder Request:%0A" +
     cart.map(i => `- ${i.name} (x${i.quantity})`).join("%0A") +
@@ -146,7 +146,7 @@ function sendEmailOrder() {
     return;
   }
 
-  const email = "righteouonyedi@gmail.com";
+  const email = "sphamandlamavuso25@gmail.com";
   const subject = "Drink Order Request";
   const body =
     "Hello Mav's Refreshments,\n\nOrder Request:\n" +
