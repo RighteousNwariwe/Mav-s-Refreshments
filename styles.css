@@ -23,7 +23,7 @@
   font-weight: 400;
   letter-spacing: 2px;
   white-space: nowrap;
-  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 50%, #ffd700 100%);
+  background: linear-gradient(135deg, #fffcfb 0%, #ffffff 50%, #ffffff 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -148,7 +148,7 @@ body::after {
 }
 
 .cart-btn {
-  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #8d8888cc 100%);
   color: white;
   border: none;
   padding: 10px 20px;
@@ -157,7 +157,7 @@ body::after {
   font-family: 'Poppins', sans-serif;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.4);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.4);
 }
 
 .cart-btn:hover {
@@ -854,7 +854,7 @@ body::after {
 
 .product-card button {
   margin-top: 10px;
-  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  background: linear-gradient(135deg, #000000 0%, #000000 100%);
   color: white;
   border: none;
   padding: 12px;
@@ -1015,12 +1015,12 @@ footer p {
   border: none;
   padding: 6px 10px;
   border-radius: 6px;
-  background: #ff6b35;
-  color: white;
+  background: #000000;
+  color: rgb(255, 255, 255);
 }
 
 .remove-btn {
-  background: #d9534f;
+  background: #ff0800;
 }
 
 .send-btn {
